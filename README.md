@@ -113,3 +113,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Data provided by HackerEarth and YourStory
 - Built with Streamlit
 - Powered by Snowflake
+
+> Daily check update on 2025-12-18T04:33:10Z
